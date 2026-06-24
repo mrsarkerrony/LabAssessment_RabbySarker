@@ -1,0 +1,1 @@
+ Saving a snapshot of changes to the repository with a descriptive message.
